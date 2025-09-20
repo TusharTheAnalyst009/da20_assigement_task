@@ -1,0 +1,7 @@
+"product_id","product_name","price","product_category","stock_quantity","discontinued"
+101,"Laptop","750.00","electronics",10,1
+102,"Mobile Phone","250.00","electronics",0,1
+103,"Tablet","150.00","electronics",15,0
+104,"Headphones","80.00","accessories",8,1
+105,"Keyboard","120.00","accessories",20,0
+106,"Digital Watch","1000.00","accessories",5,1

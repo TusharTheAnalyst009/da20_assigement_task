@@ -1,0 +1,6 @@
+"customer_id","customer_name","state","region","order_id"
+1,"Alice Green","California","West",101
+2,"Bob Miller","Nevada","West",102
+3,"Charlie White","Texas","South",103
+4,"Diana King","Nevada","West",104
+5,"Ethan Hill","Florida","South",105
